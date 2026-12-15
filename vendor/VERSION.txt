@@ -1,0 +1,7 @@
+ONNX Runtime Web 1.31.1
+Source: https://www.npmjs.com/package/onnxruntime-web/v/1.31.1
+Runtime files: ort.wasm.min.mjs, ort-wasm-simd-threaded.mjs, ort-wasm-simd-threaded.wasm
+Runtime files copied without modification from the version-pinned package dist directory.
+License and third-party notices: microsoft/onnxruntime upstream main, retrieved 2026-12-11.
+https://github.com/microsoft/onnxruntime/blob/main/LICENSE
+https://github.com/microsoft/onnxruntime/blob/main/ThirdPartyNotices.txt

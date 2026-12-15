@@ -1,0 +1,57 @@
+{
+  "name": "YOLO26n Fire & Smoke V1",
+  "file": "Model-v1.onnx",
+  "version": "2026-12-10-epoch25",
+  "source_checkpoint": "yolo26n_fire_smoke_best.pt",
+  "source_sha256": "6dcb853dbb33ac0c7466888509f670facea791d6384f096b9b954813386526c5",
+  "onnx_sha256": "3306d88b435d373153ac389cfaae0c93415cf5e85f6ca67dad19a0813415df16",
+  "onnx_bytes": 9853331,
+  "best_epoch": 25,
+  "completed_epochs": 45,
+  "classes": [
+    "flame",
+    "smoke"
+  ],
+  "input": {
+    "name": "images",
+    "shape": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "dtype": "float32",
+    "color": "RGB",
+    "scale": "0..1",
+    "letterbox_value": 114
+  },
+  "output": {
+    "name": "output0",
+    "shape": [
+      1,
+      6,
+      8400
+    ],
+    "channels": [
+      "center_x",
+      "center_y",
+      "width",
+      "height",
+      "flame_score",
+      "smoke_score"
+    ],
+    "box_units": "input_pixels",
+    "postprocess": "best class per anchor, then class-aware NMS"
+  },
+  "onnx_opset": 17,
+  "onnx_ir_version": 8,
+  "ultralytics": "8.4.231",
+  "torch": "2.11.0+cu128",
+  "original_pytorch_validation": {
+    "metrics/precision(B)": 0.9115496037964321,
+    "metrics/recall(B)": 0.8799025127427662,
+    "metrics/mAP50(B)": 0.9254285909507258,
+    "metrics/mAP50-95(B)": 0.6809384203866806
+  },
+  "note": "Validation scores are from the PyTorch V1 checkpoint. Video detection is for evaluation only."
+}
